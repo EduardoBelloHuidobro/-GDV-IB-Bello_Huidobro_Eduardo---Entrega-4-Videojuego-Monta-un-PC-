@@ -1,0 +1,36 @@
+{
+	"name": "Hoja de eventos 1",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 716894707637909,
+					"parameters": {
+						"object": "Torre"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "pin-to-object-imagepoint",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 262928510077255,
+					"behaviorType": "Pegado",
+					"parameters": {
+						"pin-to": "Torre",
+						"image-point": "Torre.ImagePointX(304)",
+						"angle": true,
+						"width-type": "no",
+						"height-type": "no",
+						"z": false
+					}
+				}
+			],
+			"sid": 231210929672079
+		}
+	],
+	"sid": 569114745685213
+}
