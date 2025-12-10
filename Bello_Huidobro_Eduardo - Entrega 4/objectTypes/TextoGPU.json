@@ -1,0 +1,9 @@
+{
+	"name": "TextoGPU",
+	"plugin-id": "TextBox",
+	"sid": 235964389694867,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": []
+}

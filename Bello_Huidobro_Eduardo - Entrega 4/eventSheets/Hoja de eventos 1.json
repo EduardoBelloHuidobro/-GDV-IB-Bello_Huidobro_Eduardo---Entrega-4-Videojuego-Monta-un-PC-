@@ -1,0 +1,841 @@
+{
+	"name": "Hoja de eventos 1",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "Puntos",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 668608483810437
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 716894707637909,
+					"parameters": {
+						"object": "Torre"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "pin-to-object-imagepoint",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 472774034322152,
+					"behaviorType": "Pegado",
+					"parameters": {
+						"pin-to": "Torre",
+						"image-point": "1",
+						"angle": true,
+						"width-type": "no",
+						"height-type": "no",
+						"z": false
+					}
+				}
+			],
+			"sid": 231210929672079
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "CPU",
+					"sid": 314444480631437,
+					"parameters": {
+						"object": "Motherboard"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "pin-to-object-imagepoint",
+					"objectClass": "CPU",
+					"sid": 892730219432944,
+					"behaviorType": "Pegado",
+					"parameters": {
+						"pin-to": "Motherboard",
+						"image-point": "1",
+						"angle": true,
+						"width-type": "no",
+						"height-type": "no",
+						"z": false
+					}
+				}
+			],
+			"sid": 546862147387809
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "RAM",
+					"sid": 937197347708819,
+					"parameters": {
+						"object": "Motherboard"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "pin-to-object-imagepoint",
+					"objectClass": "RAM",
+					"sid": 574242916462353,
+					"behaviorType": "Pegado",
+					"parameters": {
+						"pin-to": "Motherboard",
+						"image-point": "3",
+						"angle": true,
+						"width-type": "no",
+						"height-type": "no",
+						"z": false
+					}
+				}
+			],
+			"sid": 642533417922267
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Motherboard",
+					"sid": 764686910839099,
+					"parameters": {
+						"object": "Torre"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "pin-to-object-imagepoint",
+					"objectClass": "Motherboard",
+					"sid": 173881031806483,
+					"behaviorType": "Pegado",
+					"parameters": {
+						"pin-to": "Torre",
+						"image-point": "2",
+						"angle": true,
+						"width-type": "no",
+						"height-type": "no",
+						"z": false
+					}
+				}
+			],
+			"sid": 750629638714497
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "GPU",
+					"sid": 370861276875405,
+					"parameters": {
+						"object": "Motherboard"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "pin-to-object-imagepoint",
+					"objectClass": "GPU",
+					"sid": 257695858748063,
+					"behaviorType": "Pegado",
+					"parameters": {
+						"pin-to": "Motherboard",
+						"image-point": "4",
+						"angle": true,
+						"width-type": "no",
+						"height-type": "no",
+						"z": false
+					}
+				}
+			],
+			"sid": 230133422538151
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Disipador",
+					"sid": 464246517375463,
+					"parameters": {
+						"object": "Motherboard"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "pin-to-object-imagepoint",
+					"objectClass": "Disipador",
+					"sid": 865938682330456,
+					"behaviorType": "Pegado",
+					"parameters": {
+						"pin-to": "Motherboard",
+						"image-point": "1",
+						"angle": true,
+						"width-type": "no",
+						"height-type": "no",
+						"z": false
+					}
+				}
+			],
+			"sid": 133946082625689
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-text",
+					"objectClass": "TextoDisipador",
+					"sid": 401572180145544,
+					"parameters": {
+						"text": "\"Disipador\"",
+						"case": "case-insensitive"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "TextoDisipador",
+					"sid": 707833895347135
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "Disipador",
+					"sid": 368977234454725,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "enabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "Disipador",
+					"sid": 647533005472081,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "enabled"
+					}
+				}
+			],
+			"sid": 295935989549477
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-text",
+					"objectClass": "TextoGPU",
+					"sid": 214002198906560,
+					"parameters": {
+						"text": "\"GPU\"",
+						"case": "case-insensitive"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "TextoGPU",
+					"sid": 573872138628050
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "GPU",
+					"sid": 553646146365177,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "enabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "GPU",
+					"sid": 589886600765431,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "enabled"
+					}
+				}
+			],
+			"sid": 912656676358320
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-text",
+					"objectClass": "TextoRAM",
+					"sid": 209259270835513,
+					"parameters": {
+						"text": "\"RAM\"",
+						"case": "case-insensitive"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "TextoRAM",
+					"sid": 144871394527314
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "RAM",
+					"sid": 208092986195057,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "enabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "RAM",
+					"sid": 858850582009072,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "enabled"
+					}
+				}
+			],
+			"sid": 278777591898693
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-text",
+					"objectClass": "TextoPlaca",
+					"sid": 419871709292882,
+					"parameters": {
+						"text": "\"Placa base\"",
+						"case": "case-insensitive"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "TextoPlaca",
+					"sid": 883287573402116
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "Motherboard",
+					"sid": 777825154441333,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "enabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "Motherboard",
+					"sid": 338103055752094,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "enabled"
+					}
+				}
+			],
+			"sid": 291202714267822
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-text",
+					"objectClass": "TextoPSU",
+					"sid": 722961020642737,
+					"parameters": {
+						"text": "\"Fuente de alimentacion\"",
+						"case": "case-insensitive"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "TextoPSU",
+					"sid": 393871946399028
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 386886840223660,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "enabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 503119537951247,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "enabled"
+					}
+				}
+			],
+			"sid": 456299485534977
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-text",
+					"objectClass": "TextoCPU",
+					"sid": 512123758615693,
+					"parameters": {
+						"text": "\"Procesador\"",
+						"case": "case-insensitive"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "TextoCPU",
+					"sid": 922269845971217
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "CPU",
+					"sid": 603714678377397,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "enabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "CPU",
+					"sid": 319491698169275,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "enabled"
+					}
+				}
+			],
+			"sid": 428771268578439
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-visible",
+					"objectClass": "TextoCPU",
+					"sid": 524304863258529
+				}
+			],
+			"actions": [
+				{
+					"id": "set-enabled",
+					"objectClass": "CPU",
+					"sid": 913900445412443,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "disabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "CPU",
+					"sid": 201970502647518,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "disabled"
+					}
+				}
+			],
+			"sid": 856793704148374
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-visible",
+					"objectClass": "TextoDisipador",
+					"sid": 751073542700367
+				}
+			],
+			"actions": [
+				{
+					"id": "set-enabled",
+					"objectClass": "Disipador",
+					"sid": 270909012943367,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "disabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "Disipador",
+					"sid": 535608541716091,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "disabled"
+					}
+				}
+			],
+			"sid": 920118035844152
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-visible",
+					"objectClass": "TextoGPU",
+					"sid": 576477677624887
+				}
+			],
+			"actions": [
+				{
+					"id": "set-enabled",
+					"objectClass": "GPU",
+					"sid": 829210048755000,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "disabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "GPU",
+					"sid": 899235714618573,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "disabled"
+					}
+				}
+			],
+			"sid": 374941579764238
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-visible",
+					"objectClass": "TextoPSU",
+					"sid": 877614123867128
+				}
+			],
+			"actions": [
+				{
+					"id": "set-enabled",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 637678286948676,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "disabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 242028017276413,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "disabled"
+					}
+				}
+			],
+			"sid": 392637131658558
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-visible",
+					"objectClass": "TextoRAM",
+					"sid": 954062080947132
+				}
+			],
+			"actions": [
+				{
+					"id": "set-enabled",
+					"objectClass": "RAM",
+					"sid": 562628352723583,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "disabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "RAM",
+					"sid": 759468267196437,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "disabled"
+					}
+				}
+			],
+			"sid": 417571536381594
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-visible",
+					"objectClass": "TextoPlaca",
+					"sid": 446104460438839
+				}
+			],
+			"actions": [
+				{
+					"id": "set-enabled",
+					"objectClass": "Motherboard",
+					"sid": 799189688564107,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "disabled"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "Motherboard",
+					"sid": 441674367821565,
+					"behaviorType": "DesplazarHasta",
+					"parameters": {
+						"state": "disabled"
+					}
+				}
+			],
+			"sid": 185976356064747
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 675358927577636
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "TextoPuntos",
+					"sid": 742253687581671,
+					"parameters": {
+						"text": "\"Puntuación:  \" & Puntos"
+					}
+				}
+			],
+			"sid": 591613950318992
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "GPU",
+					"sid": 136947031848467,
+					"parameters": {
+						"object": "Motherboard"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 542020616860502,
+					"parameters": {
+						"variable": "Puntos",
+						"value": "25"
+					}
+				},
+				{
+					"id": "set-collisions-enabled",
+					"objectClass": "GPU",
+					"sid": 311701648412692,
+					"parameters": {
+						"collisions": "disabled"
+					}
+				}
+			],
+			"sid": 588171541876778
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "CPU",
+					"sid": 344042962588812,
+					"parameters": {
+						"object": "Motherboard"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 832676493343957,
+					"parameters": {
+						"variable": "Puntos",
+						"value": "20"
+					}
+				},
+				{
+					"id": "set-collisions-enabled",
+					"objectClass": "CPU",
+					"sid": 267516155562697,
+					"parameters": {
+						"collisions": "disabled"
+					}
+				}
+			],
+			"sid": 777191515343238
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Disipador",
+					"sid": 734486870051724,
+					"parameters": {
+						"object": "Motherboard"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 990169518060737,
+					"parameters": {
+						"variable": "Puntos",
+						"value": "15"
+					}
+				},
+				{
+					"id": "set-collisions-enabled",
+					"objectClass": "Disipador",
+					"sid": 449594830444344,
+					"parameters": {
+						"collisions": "disabled"
+					}
+				}
+			],
+			"sid": 888686036906431
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 284946174186149,
+					"parameters": {
+						"object": "Torre"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 845284081260530,
+					"parameters": {
+						"variable": "Puntos",
+						"value": "20"
+					}
+				},
+				{
+					"id": "set-collisions-enabled",
+					"objectClass": "FuenteDeAlimentacion",
+					"sid": 226143927176656,
+					"parameters": {
+						"collisions": "disabled"
+					}
+				}
+			],
+			"sid": 891557994781964
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Motherboard",
+					"sid": 350172711015795,
+					"parameters": {
+						"object": "Torre"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 146806433280594,
+					"parameters": {
+						"variable": "Puntos",
+						"value": "50"
+					}
+				},
+				{
+					"id": "set-collisions-enabled",
+					"objectClass": "Motherboard",
+					"sid": 870554379680898,
+					"parameters": {
+						"collisions": "disabled"
+					}
+				}
+			],
+			"sid": 674791836684326
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "RAM",
+					"sid": 484722396470821,
+					"parameters": {
+						"object": "Motherboard"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 258789931299593,
+					"parameters": {
+						"variable": "Puntos",
+						"value": "30"
+					}
+				},
+				{
+					"id": "set-collisions-enabled",
+					"objectClass": "RAM",
+					"sid": 118271093168396,
+					"parameters": {
+						"collisions": "disabled"
+					}
+				}
+			],
+			"sid": 492981512637560
+		}
+	],
+	"sid": 569114745685213
+}

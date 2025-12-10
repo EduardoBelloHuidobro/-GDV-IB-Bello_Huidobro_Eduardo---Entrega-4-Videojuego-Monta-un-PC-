@@ -1,0 +1,9 @@
+{
+	"name": "TextoDisipador",
+	"plugin-id": "TextBox",
+	"sid": 450071046836926,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": []
+}
